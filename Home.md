@@ -1,1 +1,1 @@
-Welcome to the Buszy wiki!
+Welcome to the Buszy 
