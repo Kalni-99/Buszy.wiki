@@ -1,4 +1,4 @@
-# **Welcome to the Buszy **
+# Welcome to the Buszy 
 
 frontend URL - http://buszy.me/
 
