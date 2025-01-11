@@ -8,4 +8,4 @@ backend URL IP address - http://54.243.114.235/
 
 swagger URL - http://api.buszy.me/documentation/json
 
-Postman URL - https://www.postman.com/blue-desert-287998/workspace/kalani99/request/19271002-a3788a46-95e2-4ad4-b48f-6270052a9a4e?action=share&creator=19271002&ctx=documentation
+Postman URL - https://blue-capsule-965811.postman.co/workspace/Team-Workspace~3833c962-8540-4d45-8912-6aff7d386be6/collection/40945877-c92c4f83-3aa4-46f8-a588-01f369679fe2?action=share&creator=40945877
